@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="136" viewBox="0 0 412 136" role="img" aria-label="Lodiq: Desktop client for SQL Server and Postgres on macOS and Windows. Public soon"><rect x="0.5" y="0.5" width="411" height="127" rx="14" fill="#151b23" stroke="#3d444d"/><svg x="20" y="32" width="64" height="64" viewBox="0 0 160 160">
+  
+  <rect width="160" height="160" rx="36" fill="#14463f"/>
+  <g fill="#2c6b60">
+    <rect x="26" y="26" width="32" height="32" rx="7"/><rect x="64" y="26" width="32" height="32" rx="7"/><rect x="102" y="26" width="32" height="32" rx="7"/>
+    <rect x="26" y="64" width="32" height="32" rx="7"/><rect x="102" y="64" width="32" height="32" rx="7"/>
+    <rect x="26" y="102" width="32" height="32" rx="7"/><rect x="64" y="102" width="32" height="32" rx="7"/><rect x="102" y="102" width="32" height="32" rx="7"/>
+  </g>
+  <path d="M80 65L93 72.5V87.5L80 95L67 87.5V72.5Z" fill="#f2b33d" stroke="#f2b33d" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="102" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc" >Lodiq</text><text x="102" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9198a1" >Desktop client for SQL Server</text><text x="102" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9198a1" >and Postgres on macOS and Windows.</text><circle cx="108" cy="105" r="6" fill="#dea584"/><text x="120" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9198a1" >Rust</text><text x="392" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5b941" text-anchor="end">Public soon</text></svg>
