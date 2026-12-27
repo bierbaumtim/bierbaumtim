@@ -1,20 +1,25 @@
-## Tim Bierbaum
-
-Backend and mobile developer from Germany.
-
-Rust · Delphi · Flutter/Dart · C# · [LinkedIn](https://linkedin.com/in/tim-bierbaum)
+<p><img src="assets/header.svg" width="828" alt="Tim Bierbaum, backend and mobile developer from Germany. Rust, Delphi, Flutter, Dart, C#."></p>
 
 ### Projects
 
-- **Oraci** (public soon): static analysis for Delphi, with an LSP server for editors and an MCP server for AI agents
-- **[keel](https://github.com/bierbaumtim/keel)**: desktop app for working with many Git repositories at once
-- **Lodiq** (public soon): desktop client for SQL Server and Postgres on macOS and Windows
-- **[yalp](https://github.com/bierbaumtim/yalp)**: logging package for Dart
-- **[xsd-delphi-code-gen](https://github.com/bierbaumtim/xsd-delphi-code-gen)**: generates Delphi code from XSD files
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oraci-dark.svg"><img src="assets/oraci-light.svg" width="272" alt="Oraci: static analysis for Delphi, public soon"></picture>
+<a href="https://github.com/bierbaumtim/keel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keel-dark.svg"><img src="assets/keel-light.svg" width="272" alt="keel: desktop app for many Git repositories"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/lodiq-dark.svg"><img src="assets/lodiq-light.svg" width="272" alt="Lodiq: SQL Server and Postgres client, public soon"></picture>
+</p>
+<p>
+<a href="https://github.com/bierbaumtim/yalp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yalp-dark.svg"><img src="assets/yalp-light.svg" width="412" alt="yalp: logging package for Dart"></picture></a>
+<a href="https://github.com/bierbaumtim/xsd-delphi-code-gen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/xsd-dark.svg"><img src="assets/xsd-light.svg" width="412" alt="xsd-delphi-code-gen: Delphi code from XSD files"></picture></a>
+</p>
 
 ### Open source contributions
 
-[home_widget](https://github.com/ABausG/home_widget/pulls?q=is%3Apr+is%3Amerged+author%3Abierbaumtim) · [flutter_secure_storage](https://github.com/juliansteenbakker/flutter_secure_storage/pulls?q=is%3Apr+is%3Amerged+author%3Abierbaumtim)
+<p>
+<a href="https://github.com/ABausG/home_widget/pulls?q=is%3Apr+is%3Amerged+author%3Abierbaumtim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/home-widget-dark.svg"><img src="assets/home-widget-light.svg" width="412" alt="home_widget: iOS Uint8List support"></picture></a>
+<a href="https://github.com/juliansteenbakker/flutter_secure_storage/pulls?q=is%3Apr+is%3Amerged+author%3Abierbaumtim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/secure-storage-dark.svg"><img src="assets/secure-storage-light.svg" width="412" alt="flutter_secure_storage: Keychain fixes"></picture></a>
+</p>
+
+<p><a href="https://linkedin.com/in/tim-bierbaum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="190" alt="Connect on LinkedIn"></picture></a></p>
 
 ### Latest releases
 {{ range recentReleases 3 }}

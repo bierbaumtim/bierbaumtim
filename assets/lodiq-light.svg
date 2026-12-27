@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="256" viewBox="0 0 272 256" role="img" aria-label="Lodiq: Desktop client for SQL Server and Postgres on macOS and Windows. Public soon"><rect x="0.5" y="0.5" width="271" height="255" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/><svg x="22" y="22" width="72" height="72" viewBox="0 0 160 160">
+  
+  <rect width="160" height="160" rx="36" fill="#14463f"/>
+  <g fill="#2c6b60">
+    <rect x="26" y="26" width="32" height="32" rx="7"/><rect x="64" y="26" width="32" height="32" rx="7"/><rect x="102" y="26" width="32" height="32" rx="7"/>
+    <rect x="26" y="64" width="32" height="32" rx="7"/><rect x="102" y="64" width="32" height="32" rx="7"/>
+    <rect x="26" y="102" width="32" height="32" rx="7"/><rect x="64" y="102" width="32" height="32" rx="7"/><rect x="102" y="102" width="32" height="32" rx="7"/>
+  </g>
+  <path d="M80 65L93 72.5V87.5L80 95L67 87.5V72.5Z" fill="#f2b33d" stroke="#f2b33d" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="22" y="134" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1f2328" >Lodiq</text><text x="22" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" >Desktop client for</text><text x="22" y="183" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" >SQL Server and Postgres</text><text x="22" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" >on macOS and Windows.</text><circle cx="28" cy="229" r="6" fill="#dea584"/><text x="40" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#59636e" >Rust</text><text x="250" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#4338ca" text-anchor="end">Public soon</text></svg>
